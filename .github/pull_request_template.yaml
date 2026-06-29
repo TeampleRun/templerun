@@ -1,0 +1,35 @@
+name: Team Pull Request Template
+description: TeampleRun PR 작성 및 리뷰 체크리스트
+base_rules:
+  feature: develop
+  hotfix: develop
+  release: main
+  develop: main
+branch_naming:
+  format: "Type/#issue-number/description"
+  examples:
+    - "Feat/#1/project-setup"
+    - "Fix/#12/login-token-refresh"
+    - "Hotfix/#20/production-error"
+    - "Release/#30/v1.0.0"
+review_rules:
+  required_approvals: 1
+  require_coderabbit_first_review: true
+  notify_after_coderabbit_fixes: Discord
+  merge_after_approval: true
+sections:
+  - title: 작업 내용
+    required: true
+  - title: 작업 결과
+    required: true
+  - title: 변경 사항
+    required: true
+  - title: 테스트
+    required: true
+  - title: 리뷰 체크리스트
+    required: true
+  - title: 리뷰 요청사항
+    required: false
+  - title: 관련 이슈
+    required: true
+

@@ -1,0 +1,70 @@
+name: "🐞 버그 리포트"
+description: 발견한 버그를 제보합니다.
+title: "fix: "
+labels: ["bug"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📄 About
+
+        발생한 버그와 재현 방법을 작성해주세요.
+
+  - type: textarea
+    id: about
+    attributes:
+      label: "📄 About"
+      description: "어떤 문제가 발생했는지 작성해주세요."
+      placeholder: "버그 상황을 요약해주세요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "🔁 재현 방법"
+      description: "버그를 재현할 수 있는 단계를 작성해주세요."
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "✅ 기대 동작"
+      description: "정상적으로 기대한 동작을 작성해주세요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "❌ 실제 동작"
+      description: "실제로 발생한 동작을 작성해주세요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: todo
+    attributes:
+      label: "✅ To Do"
+      description: "해당 이슈와 관련된 할 일을 작성해주세요."
+      value: |
+        - [ ] 
+    validations:
+      required: false
+
+  - type: textarea
+    id: preview
+    attributes:
+      label: "🎨 Preview"
+      description: "문제가 발생한 화면을 첨부해주세요."
+      placeholder: "스크린샷, 영상, 로그 등을 첨부해주세요."
+    validations:
+      required: false
+

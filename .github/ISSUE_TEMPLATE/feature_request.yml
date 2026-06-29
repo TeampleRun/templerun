@@ -1,0 +1,42 @@
+name: "🚀 기능 제안"
+description: 새로운 기능 또는 개선 사항을 제안합니다.
+title: "feat: "
+labels: ["feature"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📄 About
+
+        해당 이슈에 대한 내용을 작성해주세요.
+
+  - type: textarea
+    id: about
+    attributes:
+      label: "📄 About"
+      description: "해당 이슈에 대한 내용을 작성해주세요."
+      placeholder: "어떤 기능을 왜 추가하려는지 작성해주세요."
+    validations:
+      required: true
+
+  - type: textarea
+    id: todo
+    attributes:
+      label: "✅ To Do"
+      description: "해당 이슈와 관련된 할 일을 작성해주세요."
+      value: |
+        - [ ] 
+    validations:
+      required: true
+
+  - type: textarea
+    id: preview
+    attributes:
+      label: "🎨 Preview"
+      description: "작업하고자 하는 내용의 뷰를 첨부해주세요."
+      placeholder: "스크린샷, 와이어프레임, Figma 링크 등을 첨부해주세요."
+    validations:
+      required: false
+
